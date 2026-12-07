@@ -62,6 +62,9 @@
     },
     "sockjs": {
       "websocket-driver": "0.8.3"
+    },
+    "webpack-dev-server@4.15.2": {
+      "webpack-dev-middleware": "7.4.6"
     }
   }
 }
